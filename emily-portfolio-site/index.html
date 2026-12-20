@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emily Silva — Designer Gráfico | Portfólio</title>
+  <meta
+    name="description"
+    content="Portfólio de Emily Silva — Designer Gráfico com +5 anos de experiência em Infoprodutos, Criativos para Tráfego Pago, Social Media, Carrosséis, Identidade Visual, Motion e Web."
+  />
+  <meta property="og:title" content="Emily Silva — Designer Gráfico | Portfólio" />
+  <meta
+    property="og:description"
+    content="Criativos de alta conversão, áreas de membros Hotmart/Kiwify, carrosséis, identidades visuais, motion e páginas digitais."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@500;600&family=Montserrat:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegação -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-logo" aria-label="Emily Silva — Início">
+        <span class="brand-dot"></span>
+        <span id="brand-name">Emily Silva</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#softwares">Softwares</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#emilysilvadsgn">EmilySilvaDSGN</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a id="header-wa-btn" href="#contato" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          Conversar
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#softwares">Softwares</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#emilysilvadsgn">EmilySilvaDSGN</a>
+      <a href="#contato">Contato</a>
+      <div class="mobile-drawer-actions">
+        <a id="mobile-wa-btn" href="#contato" class="btn btn-primary" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 3D Real em WebGL2 + Assinatura LED Neon Animada no Fundo -->
+    <section class="hero-3d" id="hero-3d" aria-label="Portfólio — Emily Silva">
+      <!-- Fundo Preto + Animação panorâmica delimitada entre o status do topo e os botões de baixo -->
+      <div class="hero-neon-bg" id="hero-neon-bg" aria-hidden="true">
+        <svg class="hero-neon-svg" id="hero-neon-svg" viewBox="0 0 2100 860" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <filter id="neon-mask-soft" filterUnits="userSpaceOnUse" x="0" y="0" width="2100" height="860">
+              <feGaussianBlur stdDeviation="4.5" />
+            </filter>
+            <mask id="neon-write-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="2100" height="860">
+              <rect width="2100" height="860" fill="#000000" />
+              <g id="neon-write-mask-strokes" filter="url(#neon-mask-soft)" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round"></g>
+            </mask>
+            <filter id="neon-caos-aura" filterUnits="userSpaceOnUse" x="-120" y="-120" width="2340" height="1100">
+              <feGaussianBlur stdDeviation="21" />
+            </filter>
+            <filter id="neon-caos-glow" filterUnits="userSpaceOnUse" x="-100" y="-100" width="2300" height="1060">
+              <feGaussianBlur stdDeviation="6.0" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+
+          <!-- Partículas sutis de brilho vermelho puro ao redor do neon -->
+          <g id="neon-caos-sparks" fill="#ff0c0c"></g>
+
+          <!-- Camada 1: Aura atmosférica vermelha pura profunda no fundo preto -->
+          <g filter="url(#neon-caos-aura)" opacity="0.65">
+            <g id="neon-caos-layer-aura" mask="url(#neon-write-mask)" stroke="#e60000" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"></g>
+          </g>
+
+          <!-- Camada 2: Tubo LED neon vermelho vivo nítido em contorno duplo vazado -->
+          <g filter="url(#neon-caos-glow)" opacity="1">
+            <g id="neon-caos-layer-tube" mask="url(#neon-write-mask)" stroke="#ff0404" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round"></g>
+          </g>
+
+          <!-- Camada 3: Filamento central vermelho-escarlate incandescente (sem tom rosado) -->
+          <g id="neon-caos-layer-core" mask="url(#neon-write-mask)" stroke="#ff3828" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.93"></g>
+        </svg>
+      </div>
+
+      <canvas id="hero-3d-canvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-3d-inner">
+        <div class="hero-top-status">
+        <span class="hero-author-tag">Designer gráfico e desenvolvedor Web </span>
+        </div>
+
+        <div class="webgl-stage-spacer" role="heading" aria-level="1" aria-label="PORTFOLIO — Emily Silva">
+          <div id="hero-3d-fallback" class="hero-3d-fallback" hidden>
+            <span class="fallback-top">PORTFOLIO</span>
+          </div>
+        </div>
+
+        <div class="hero-3d-dock">
+          <div class="hero-ctas hero-ctas-center">
+            <a href="#projetos" class="btn btn-primary">Explorar Portfólio ↓</a>
+           <div class="status-pill status-pill-cinema">
+            <span class="status-dot"></span>
+            <span id="hero-availability">Disponível para contratação</span>
+          </div>
+
+          <div class="social-bar social-bar-center" id="hero-socials" aria-label="Links profissionais"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de Logos de Clientes (1 linha deslizante) + Galeria Visual Full-Bleed em 2 Fileiras (Referência Pinterest) -->
+    <section class="reel-band" aria-label="Marcas atendidas e prévia visual dos projetos">
+      <div class="client-logos-marquee" aria-label="Marcas e clientes atendidos">
+        <div class="client-logos-track" id="client-marks-strip"></div>
+      </div>
+
+      <div class="marquee-shell" aria-label="Vitrine visual de trabalhos">
+        <div class="marquee-row marquee-left" id="marquee-row-1"></div>
+        <div class="marquee-row marquee-right" id="marquee-row-2"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE MIM (Estilo Pinterest 00:02-00:03: Fundo Preto + Título Vazado->Sólido + Objetos 3D nos Cantos) -->
+    <section class="about-cinema" id="sobre" aria-label="Sobre Mim">
+      <!-- 4 Esculturas 3D Glossy nas Cores da Emily (Prata, Cromo & Vermelho Rubi) -->
+      <div class="ornament-3d orn-tl" data-parallax="0.14" aria-hidden="true">
+        <!-- Estrela líquida cromada 3D -->
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="chromeBlob" cx="35%" cy="28%" r="68%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="35%" stop-color="#C9D0DC"/>
+              <stop offset="72%" stop-color="#4A5060"/>
+              <stop offset="100%" stop-color="#14161D"/>
+            </radialGradient>
+            <linearGradient id="chromeEdge" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="50%" stop-color="#FF3347" stop-opacity="0.65"/>
+              <stop offset="100%" stop-color="#9CA3B8"/>
+            </linearGradient>
+          </defs>
+          <path d="M90 12 C104 52, 118 68, 162 56 C132 88, 134 106, 166 132 C122 122, 108 134, 96 170 C80 132, 66 122, 22 138 C52 104, 52 86, 16 62 C62 70, 76 54, 90 12 Z" fill="url(#chromeBlob)" stroke="url(#chromeEdge)" stroke-width="2.5"/>
+          <ellipse cx="78" cy="64" rx="18" ry="8" transform="rotate(-24 78 64)" fill="#FFFFFF" fill-opacity="0.72"/>
+        </svg>
+      </div>
+
+      <div class="ornament-3d orn-tr" data-parallax="-0.16" aria-hidden="true">
+        <!-- Cubo 3D vidro-rubi lapidado -->
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FF4757"/>
+              <stop offset="100%" stop-color="#990012"/>
+            </linearGradient>
+            <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F50000"/>
+              <stop offset="100%" stop-color="#4A0008"/>
+            </linearGradient>
+            <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2A1217"/>
+              <stop offset="100%" stop-color="#0C0507"/>
+            </linearGradient>
+          </defs>
+          <path d="M90 20 L156 54 L90 88 L24 54 Z" fill="url(#cubeTop)" stroke="#FF8A96" stroke-width="1.5"/>
+          <path d="M24 54 L90 88 L90 158 L24 124 Z" fill="url(#cubeLeft)" stroke="#FF4757" stroke-opacity="0.55"/>
+          <path d="M156 54 L90 88 L90 158 L156 124 Z" fill="url(#cubeRight)" stroke="#FFFFFF" stroke-opacity="0.18"/>
+          <path d="M44 54 L90 32 L134 54" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="ornament-3d orn-bl" data-parallax="-0.12" aria-hidden="true">
+        <!-- Coração 3D vermelho laqueado (igual ao 00:03 na cor da Emily!) -->
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="heart3d" cx="34%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#FF5A6B"/>
+              <stop offset="32%" stop-color="#F50000"/>
+              <stop offset="76%" stop-color="#8A000B"/>
+              <stop offset="100%" stop-color="#2D0004"/>
+            </radialGradient>
+          </defs>
+          <path d="M90 154 C42 122, 18 92, 18 60 C18 35, 38 18, 62 18 C76 18, 86 26, 90 36 C94 26, 104 18, 118 18 C142 18, 162 35, 162 60 C162 92, 138 122, 90 154 Z" fill="url(#heart3d)" stroke="#FF7A87" stroke-opacity="0.45" stroke-width="1.5"/>
+          <ellipse cx="56" cy="52" rx="18" ry="10" transform="rotate(-32 56 52)" fill="#FFFFFF" fill-opacity="0.58"/>
+          <circle cx="44" cy="68" r="4" fill="#FFFFFF" fill-opacity="0.45"/>
+        </svg>
+      </div>
+
+      <div class="ornament-3d orn-br" data-parallax="0.15" aria-hidden="true">
+        <!-- Flor/Gema 3D prata e vermelho rubi -->
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="petal3d" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="38%" stop-color="#E5E7EB"/>
+              <stop offset="75%" stop-color="#525866"/>
+              <stop offset="100%" stop-color="#181A22"/>
+            </radialGradient>
+            <radialGradient id="coreRed" cx="38%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#FF6B7A"/>
+              <stop offset="48%" stop-color="#F50000"/>
+              <stop offset="100%" stop-color="#580008"/>
+            </radialGradient>
+          </defs>
+          <circle cx="90" cy="44" r="30" fill="url(#petal3d)"/>
+          <circle cx="134" cy="76" r="30" fill="url(#petal3d)"/>
+          <circle cx="117" cy="128" r="30" fill="url(#petal3d)"/>
+          <circle cx="63" cy="128" r="30" fill="url(#petal3d)"/>
+          <circle cx="46" cy="76" r="30" fill="url(#petal3d)"/>
+          <circle cx="90" cy="90" r="26" fill="url(#coreRed)"/>
+          <ellipse cx="83" cy="82" rx="9" ry="5" transform="rotate(-25 83 82)" fill="#FFFFFF" fill-opacity="0.65"/>
+        </svg>
+      </div>
+
+      <div class="container about-cinema-inner">
+        <div class="outline-reveal-wrap" data-outline-reveal>
+          <h2 class="mega-display-outline" aria-hidden="true">SOBRE MIM</h2>
+          <h2 class="mega-display-solid">SOBRE MIM</h2>
+        </div>
+
+        <p class="about-manifesto" id="about-manifesto"></p>
+        <p class="about-cta-line" id="about-cta-line">Vamos criar algo incrível juntos!</p>
+
+        <div class="about-cta-wrap">
+          <a id="about-wa-btn" href="#contato" class="btn-cinema-glow" target="_blank" rel="noopener">
+            FALAR COMIGO
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra luminosa de transição para a folha branca de Serviços (igual 00:04!) -->
+      <div class="white-sheet-glow-bar" aria-hidden="true"></div>
+    </section>
+
+    <!-- SERVIÇOS + SOFTWARES (Grande Folha Branca Arredondada Estilo Pinterest 00:04-00:06) -->
+    <section class="services-sheet-wrap" id="servicos" aria-label="Serviços e Softwares">
+      <div class="services-sheet">
+        <div class="container">
+          <div class="services-header">
+            <h2 class="mega-display-dark">SERVIÇOS</h2>
+          </div>
+
+          <div class="services-numbered-list" id="services-numbered-list"></div>
+        </div>
+
+        <!-- Sua Faixa Branca Icônica de Softwares integrada na mesma folha branca! -->
+        <div class="sheet-softwares-divider" id="softwares">
+          <div class="container softwares-band-inner">
+            <div class="band-pen-art" aria-hidden="true">
+              <svg viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 8 192 C 58 186, 86 218, 128 216 C 158 214, 186 206, 206 184" stroke="#111218" stroke-width="3.5" stroke-linecap="round"/>
+                <line x1="66" y1="158" x2="146" y2="238" stroke="#4B5563" stroke-width="1.8"/>
+                <circle cx="66" cy="158" r="4.5" fill="#111218"/>
+                <circle cx="146" cy="238" r="4.5" fill="#111218"/>
+                <rect x="99" y="191" width="12" height="12" fill="#111218"/>
+                <rect x="200" y="178" width="11" height="11" fill="#F50000"/>
+                <rect x="64" y="6" width="82" height="22" rx="4" fill="#111218"/>
+                <path d="M 74 34 L 136 34 L 154 96 L 105 184 L 56 96 Z" fill="#111218"/>
+                <line x1="105" y1="184" x2="105" y2="108" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="105" cy="96" r="14" fill="#FFFFFF"/>
+              </svg>
+            </div>
+
+            <div class="band-center">
+              <h3 class="band-headline" id="softwares-headline">
+                SEU PROJETO CRIADO COM SOFTWARES DE EDIÇÃO E CRIAÇÃO PROFISSIONAIS
+              </h3>
+              <div class="red-icons-row" id="red-icons-row" role="list"></div>
+              <p class="band-active-tip" id="software-active-tip">
+                Passe o mouse ou toque em um software para ver a aplicação nos projetos.
+              </p>
+            </div>
+
+            <div class="band-toolbar-art" aria-hidden="true">
+              <svg viewBox="0 0 92 228" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="88" height="224" rx="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+                <path d="M 24 22 L 24 44 L 30 38 L 36 45 L 39 42 L 33 36 L 40 35 Z" fill="#111218"/>
+                <path d="M 58 22 L 58 44 L 64 38 L 70 45 L 73 42 L 67 36 L 74 35 Z" stroke="#9CA3AF" stroke-width="1.8" fill="none"/>
+                <circle cx="30" cy="70" r="6" stroke="#9CA3AF" stroke-width="1.8"/>
+                <path d="M30 58V62M30 78V82M18 70H22M38 70H42" stroke="#9CA3AF" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M 60 76 C 54 68, 60 58, 68 62 C 74 65, 72 76, 65 78 L 62 82" stroke="#111218" stroke-width="2" stroke-linecap="round"/>
+                <path d="M 30 96 L 38 109 L 30 120 L 22 109 Z" stroke="#111218" stroke-width="1.8"/>
+                <circle cx="30" cy="109" r="2" fill="#F50000"/>
+                <text x="64" y="118" text-anchor="middle" fill="#111218" font-family="Georgia, serif" font-size="25" font-weight="700">T</text>
+                <line x1="21" y1="152" x2="39" y2="134" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="64" cy="143" r="9.5" stroke="#9CA3AF" stroke-width="2"/>
+                <path d="M 22 188 C 26 188, 28 182, 32 178 L 38 172 C 40 170, 42 172, 40 175 L 34 182 C 31 187, 27 192, 20 190 Z" fill="#111218"/>
+                <path d="M 56 188 L 69 175 L 73 179 L 60 192 L 54 193 Z" stroke="#9CA3AF" stroke-width="1.8"/>
+                <rect x="22" y="203" width="16" height="12" rx="2" fill="#111218"/>
+                <rect x="31" y="208" width="16" height="12" rx="2" fill="#F50000" stroke="#FFFFFF" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS (Estilo Pinterest 00:07-00:10: Fundo Preto + Título Vazado->Sólido + Cards Empilhados Sticky!) -->
+    <section class="projects-stack-section" id="projetos" aria-label="Projetos Selecionados">
+      <div class="container">
+        <div class="projects-stack-header">
+          <div class="outline-reveal-wrap" data-outline-reveal>
+            <h2 class="mega-display-outline" aria-hidden="true">PROJETOS</h2>
+            <h2 class="mega-display-solid">PROJETOS</h2>
+          </div>
+
+          <div class="filter-bar filter-bar-center" id="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria"></div>
+        </div>
+
+        <!-- Baralho de Cards Empilháveis (01, 02, 03...) -->
+        <div class="projects-stack-deck" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ (Perguntas Frequentes Interativas) -->
+    <section class="faq-section" id="faq" aria-label="Perguntas Frequentes">
+      <div class="container faq-inner">
+        <div class="faq-header">
+          <div class="outline-reveal-wrap" data-outline-reveal>
+            <h2 class="mega-display-outline" aria-hidden="true">FAQ</h2>
+            <h2 class="mega-display-solid">FAQ</h2>
+          </div>
+          <p class="faq-subtitle">
+            Dúvidas frequentes sobre serviços, entregas, prazos e contratação.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- EmilySilvaDSGN (Penúltima Seção: Conexão Pessoal, Bastidores & Fotos Reais) -->
+    <section class="personal-brand-section" id="emilysilvadsgn" aria-label="EmilySilvaDSGN — Conheça quem cria o seu projeto">
+      <div class="container personal-brand-inner">
+        <div class="personal-brand-header">
+          <span class="personal-eyebrow" id="personal-eyebrow">QUEM ESTÁ POR TRÁS DAS ARTES</span>
+          <div class="outline-reveal-wrap" data-outline-reveal>
+            <h2 class="mega-display-outline personal-mega-title" aria-hidden="true">EmilySilvaDSGN</h2>
+            <h2 class="mega-display-solid personal-mega-title">EmilySilvaDSGN</h2>
+          </div>
+          <p class="personal-lead" id="personal-lead"></p>
+        </div>
+
+        <div class="personal-grid">
+          <!-- Galeria Editorial de Fotos Pessoais Reais da Emily -->
+          <div class="personal-photo-mosaic" id="personal-photo-mosaic" aria-label="Fotos pessoais de Emily Silva"></div>
+
+          <!-- História, Conexão Humana & Confiança -->
+          <div class="personal-story-col">
+            <div class="personal-live-badge">
+              <span class="status-dot"></span>
+              <span id="personal-badge-text">Atendimento humano e direto com a Emily</span>
+            </div>
+
+            <div class="personal-paragraphs" id="personal-paragraphs"></div>
+
+            <div class="personal-pillars" id="personal-pillars"></div>
+
+            <div class="personal-tags" id="personal-tags"></div>
+
+            <div class="personal-cta-row">
+              <a id="personal-wa-btn" href="#contato" class="btn btn-primary" target="_blank" rel="noopener">
+                Conversar direto comigo ↗
+              </a>
+              <a id="personal-be-btn" href="https://www.behance.net/emilysilvadesigner" class="btn btn-secondary" target="_blank" rel="noopener">
+                Ver Behance ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato Final -->
+    <section class="section section-contact" id="contato">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <h2 class="section-title">Vamos criar algo incrível para sua marca ou lançamento?</h2>
+          </div>
+
+          <div class="contact-actions" id="contact-actions"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="footer-year">2026</span> <strong id="footer-name">Emily Silva</strong> — Designer Gráfico.</p>
+      <p class="footer-note">Portfólio oficial</p>
+    </div>
+  </footer>
+
+  <!-- Modal de Case Study -->
+  <div class="modal-backdrop" id="case-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modal-close" aria-label="Fechar projeto">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox suave para ampliar fotos pessoais do feed -->
+  <div class="modal-backdrop lightbox-backdrop" id="photo-lightbox" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <div class="lightbox-dialog">
+      <button class="modal-close lightbox-close" id="lightbox-close" aria-label="Fechar foto">✕</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="data/profile.js"></script>
+  <script src="data/projects-data.js"></script>
+  <script src="data/neon-caos-paths.js"></script>
+  <script src="hero3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
